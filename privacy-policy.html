@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zesty – Gizlilik Politikası</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #1c1c1e;
+            background: #f2f2f7;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+        header {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #d1d1d6;
+            padding-bottom: 24px;
+        }
+        header h1 { font-size: 28px; font-weight: 700; color: #000; }
+        header p  { font-size: 14px; color: #8e8e93; margin-top: 6px; }
+        section { margin-bottom: 32px; }
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 10px;
+        }
+        p, li { font-size: 15px; color: #3a3a3c; margin-bottom: 8px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 6px; }
+        a { color: #007aff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .contact-box {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-top: 8px;
+            border: 1px solid #d1d1d6;
+        }
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: #8e8e93;
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #d1d1d6;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Zesty – Gizlilik Politikası</h1>
+        <p>Son güncelleme: 6 Haziran 2026 &nbsp;·&nbsp; Geliştirici: Erdem Beler</p>
+    </header>
+
+    <section>
+        <h2>Genel Bilgi</h2>
+        <p>
+            Bu gizlilik politikası, <strong>Zesty</strong> iOS uygulamasının ("Uygulama") kişisel verilerinizi nasıl
+            topladığını, kullandığını ve koruduğunu açıklamaktadır. Uygulamayı kullanarak bu politikayı kabul etmiş
+            olursunuz. Sorularınız için <a href="mailto:erdembeler@gmail.com">erdembeler@gmail.com</a> adresine yazabilirsiniz.
+        </p>
+    </section>
+
+    <section>
+        <h2>Topladığımız Veriler</h2>
+        <ul>
+            <li>
+                <strong>Hesap Bilgileri:</strong> Kayıt sırasında girdiğiniz ad ve e-posta adresi,
+                Firebase Authentication üzerinden güvenli biçimde saklanır.
+            </li>
+            <li>
+                <strong>Kullanım Verileri:</strong> Aylık tarama/yenileme sayısı, coin bakiyesi ve premium abonelik
+                durumu Google Firestore veritabanında tutulur.
+            </li>
+            <li>
+                <strong>Kamera ve Fotoğraf:</strong> Buzdolabı veya fiş taraması yapıldığında ilgili görüntü,
+                malzeme tespiti amacıyla Google Gemini API'ye gönderilir. Görüntüler sunucularımızda
+                <strong>kalıcı olarak saklanmaz</strong>; yalnızca anlık işlem için kullanılır.
+            </li>
+            <li>
+                <strong>Malzeme ve Tarif Girdileri:</strong> Girilen malzeme listesi, tarif önerileri oluşturmak
+                amacıyla Google Gemini API'ye iletilir.
+            </li>
+            <li>
+                <strong>Reklam Tanımlayıcısı (IDFA):</strong> Kişiselleştirilmiş reklamlar için cihazın IDFA'sı
+                yalnızca App Tracking Transparency (ATT) izni vermeniz halinde Google AdMob ile paylaşılır.
+                İzin verilmezse bağlamsal (kişiselleştirilmemiş) reklamlar gösterilir.
+            </li>
+            <li>
+                <strong>Kaydedilen Tarifler:</strong> Deftere eklenen tarifler yalnızca cihazınızda yerel olarak
+                (CoreData) saklanır; sunuculara gönderilmez.
+            </li>
+            <li>
+                <strong>Tercihler:</strong> Diyet türü ve mutfak ekipmanı seçimleri cihazınızda yerel olarak
+                (UserDefaults) tutulur; sunuculara gönderilmez.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Verilerin Kullanım Amacı</h2>
+        <p>Toplanan veriler yalnızca aşağıdaki amaçlarla kullanılır:</p>
+        <ul>
+            <li>Uygulamanın temel işlevlerini sunmak (tarif oluşturma, tarayıcı, geçmiş)</li>
+            <li>Kullanım limitlerini ve coin bakiyesini yönetmek</li>
+            <li>Premium abonelik durumunu doğrulamak</li>
+            <li>Ücretsiz kullanıcılara reklam göstermek</li>
+            <li>Uygulama deneyimini ve performansını iyileştirmek</li>
+        </ul>
+        <p>Verileriniz <strong>pazarlama amacıyla üçüncü taraflarla paylaşılmaz veya satılmaz.</strong></p>
+    </section>
+
+    <section>
+        <h2>Üçüncü Taraf Hizmetler</h2>
+        <ul>
+            <li>
+                <strong>Google Firebase (Authentication &amp; Firestore)</strong> – Hesap yönetimi ve kullanım
+                verilerinin saklanması.
+                <a href="https://policies.google.com/privacy" target="_blank">Gizlilik politikası →</a>
+            </li>
+            <li>
+                <strong>Google Gemini API</strong> – Yapay zeka tabanlı tarif ve görsel analizi.
+                Gönderilen veriler Google'ın API kullanım koşullarına tabidir.
+                <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Kullanım koşulları →</a>
+            </li>
+            <li>
+                <strong>Google AdMob</strong> – Ücretsiz kullanıcılara reklam gösterimi.
+                <a href="https://policies.google.com/privacy" target="_blank">Gizlilik politikası →</a>
+            </li>
+            <li>
+                <strong>Apple App Store &amp; StoreKit</strong> – Premium abonelik satın alma işlemleri Apple
+                tarafından yönetilir. Ödeme bilgilerine Zesty erişemez.
+                <a href="https://www.apple.com/legal/privacy" target="_blank">Apple gizlilik politikası →</a>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Veri Güvenliği</h2>
+        <ul>
+            <li>Sunucu tarafındaki tüm veriler Google Firebase güvenlik altyapısıyla şifrelenir.</li>
+            <li>Uygulama ile Google API'ler arasındaki iletişim HTTPS üzerinden gerçekleştirilir.</li>
+            <li>Kamera görüntüleri sunucularda kalıcı olarak saklanmaz.</li>
+            <li>Ödeme bilgileri yalnızca Apple tarafından işlenir; bu verilere erişimimiz yoktur.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Reklam ve Takip İzni (ATT)</h2>
+        <p>
+            iOS 14.5 ve üzeri cihazlarda uygulama ilk açıldığında Apple'ın App Tracking Transparency (ATT)
+            izin iletişim kutusu görüntülenir.
+        </p>
+        <ul>
+            <li><strong>İzin verilirse:</strong> Google AdMob kişiselleştirilmiş reklamlar gösterir.</li>
+            <li><strong>İzin verilmezse:</strong> Bağlamsal reklamlar gösterilir; işlevsellik etkilenmez.</li>
+        </ul>
+        <p>
+            Kararınızı değiştirmek için: <em>Ayarlar → Gizlilik ve Güvenlik → İzleme → Zesty</em>
+        </p>
+    </section>
+
+    <section>
+        <h2>Çocukların Gizliliği</h2>
+        <p>
+            Zesty uygulaması 13 yaşın altındaki çocuklara yönelik değildir ve bu kullanıcılardan bilerek
+            kişisel veri toplamaz. 13 yaşın altında bir kullanıcı fark ederseniz lütfen bizimle iletişime geçin;
+            ilgili verileri en kısa sürede sileriz.
+        </p>
+    </section>
+
+    <section>
+        <h2>Haklarınız (KVKK)</h2>
+        <p>
+            6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında aşağıdaki haklara sahipsiniz:
+        </p>
+        <ul>
+            <li>Verilerinize erişim ve kopyasını talep etme</li>
+            <li>Yanlış veya eksik verilerin düzeltilmesini isteme</li>
+            <li>Verilerinizin silinmesini talep etme (hesap silme)</li>
+            <li>Verilerin işlenmesine itiraz etme</li>
+            <li>Verilerin üçüncü taraflara aktarımını kısıtlama</li>
+        </ul>
+        <p>
+            <strong>Hesap silme talebi için</strong> <a href="mailto:erdembeler@gmail.com">erdembeler@gmail.com</a>
+            adresine "Hesabımı Sil" başlıklı bir e-posta gönderin.
+        </p>
+    </section>
+
+    <section>
+        <h2>Politika Değişiklikleri</h2>
+        <p>
+            Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama içinde bilgilendirme
+            yapılır. Güncel politikayı her zaman bu sayfada bulabilirsiniz.
+        </p>
+    </section>
+
+    <section>
+        <h2>İletişim</h2>
+        <div class="contact-box">
+            <p><strong>Erdem Beler</strong></p>
+            <p>E-posta: <a href="mailto:erdembeler@gmail.com">erdembeler@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Erdem Beler · Zesty
+    </footer>
+
+</div>
+</body>
+</html>
